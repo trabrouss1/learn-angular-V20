@@ -1,59 +1,69 @@
-# COLLECTIONMANAGERUi
+# Gestion de Collection de Managers
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.2.
+## 🎯 Objectif
 
-## Development server
+Ce projet a pour but d’approfondir mes connaissances en **Angular** à travers un cas concret.
+Mon objectif est d’apprendre à mieux structurer une application Angular, manipuler les composants, services, routes et formulaires, tout en respectant les bonnes pratiques de développement front-end.
 
-To start a local development server, run:
+## 📖 Description du projet
 
-```bash
-ng serve
-```
+L’application consiste à gérer une **collection de managers**.
+Elle permet de :
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+* Ajouter de nouveaux managers avec leurs informations.
+* Consulter la liste complète des managers enregistrés.
+* Modifier les informations d’un manager existant.
+* Supprimer un manager de la collection.
+* Rechercher un manager dans la liste.
 
-## Code scaffolding
+C’est un projet pratique pour renforcer mes compétences Angular et mettre en œuvre les concepts suivants :
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+* **Standalone Components** (sans modules)
+* **Routing Angular**
+* **Services & Injection de dépendances**
+* **Formulaires réactifs et template-driven**
+* **Gestion d’état locale**
+* **Communication entre composants**
 
-```bash
-ng generate component component-name
-```
+## 🛠️ Technologies utilisées
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+* [Angular](https://angular.io/) (20.0.0)
+* TypeScript
+* HTML5 / CSS3
+* Bootstrap ou TailwindCSS (optionnel pour le style)
 
-```bash
-ng generate --help
-```
+## 🚀 Installation et démarrage
 
-## Building
+1. Cloner le projet :
 
-To build the project run:
+   ```bash
+   git clone https://github.com/trabrouss1/learn-angular-V20
+   ```
+2. Se déplacer dans le dossier :
 
-```bash
-ng build
-```
+   ```bash
+   cd learn-angular-V20
+   ```
+3. Installer les dépendances :
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+   ```bash
+   npm install
+   ```
+4. Lancer l’application :
 
-## Running unit tests
+   ```bash
+   ng serve
+   ```
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+   Puis ouvrir [http://localhost:4200](http://localhost:4200) dans le navigateur.
 
-```bash
-ng test
-```
+## 📌 Évolutions prévues
 
-## Running end-to-end tests
+* Ajout d’une pagination pour la liste des managers.
+* Ajout de filtres avancés (par nom, rôle, département…).
+* Intégration d’une API backend pour la persistance des données.
+* Amélioration de l’UI/UX avec un design plus moderne.
 
-For end-to-end (e2e) testing, run:
+## ✨ Auteur
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Projet réalisé par **Beh Aboudramane TRAORE**, dans le but d’apprendre et de progresser en Angular.

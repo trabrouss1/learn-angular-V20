@@ -9,5 +9,5 @@ import { CollectionItemCard } from "./core/components/collection-item-card/colle
   styleUrl: './app.css'
 })
 export class App {
-  protected title = 'COLLECTION-MANAGER-ui';
+  protected readonly title = 'COLLECTION-MANAGER-ui';
 }
