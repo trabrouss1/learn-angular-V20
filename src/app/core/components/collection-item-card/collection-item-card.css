@@ -54,11 +54,12 @@
   color: #334155;
   font-size: 0.95rem;
   line-height: 1.4;
+  flex-grow: 1;
 }
 
 .item-price {
   font-size: 1.1rem;
   font-weight: 600;
   color: #1e8a3a;
-  margin-top: auto;
+  margin: 0;
 }
